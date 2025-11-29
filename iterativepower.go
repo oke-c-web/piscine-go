@@ -1,11 +1,15 @@
 package piscine
 
-func RecursivePower(nb int, power int) int {
+func IterativePower(nb int, power int) int {
 	if power < 0 {
 		return 0
-	} else if power == 0 {
-		return 1
-	} else {
-		return nb * RecursivePower(nb, power-1)
 	}
+	var result int = 1
+	for i := 1; i <= power; i++ {
+		result = result * nb
+	}
+	for i := -1; i >= power; i-- {
+		result = result * nb
+	}
+	return result
 }
