@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func StringToIntSlice(str string) []int {
 	var result []int
