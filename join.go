@@ -1,12 +1,12 @@
-package piscine 
-import "fmt"
+package piscine
+
 func Join(strs []string, sep string) string {
-    if len(str) == 0 {
+	if len(strs) == 0 {
 		return ""
 	}
 	result := strs[0]
-	for i := sep 1; i < len(str): i++ {
-		return += sep + strs[i]
+	for i := 1; i < len(strs); i++ {
+		result += sep + strs[i]
 	}
 	return result
 }
