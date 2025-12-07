@@ -6,11 +6,8 @@ func JumpOver(str string) string {
 		return "\n"
 	}
 	result := ""
-
 	for i := 2; i <= len(str)-1; i += 3 {
 		result += string(str[i])
 	}
-
 	return result + ("\n")
-
 }
