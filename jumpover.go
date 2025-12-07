@@ -1,7 +1,6 @@
 package piscine
 
 func JumpOver(str string) string {
-
 	if len(str) < 3 {
 		return "\n"
 	}
